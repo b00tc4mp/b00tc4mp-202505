@@ -1,0 +1,1 @@
+curl -X POST -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGY4ZjZlMjNmNDdjNDZkMzUzMDFiNjciLCJyb2xlIjoicGxheWVyIiwiaWF0IjoxNzYxMTQ3MTgxLCJleHAiOjE3NjExNTA3ODF9.ThEbrIIjqL7T9tHYr19aDJJLljuimtgZbAJfPW75r6Q' -H 'Content-Type: application/json' -d '{"groupId": "68f8f6e23f47c46d35301b6e", "service": "month"}' http://localhost:9090/payments -v
